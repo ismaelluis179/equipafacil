@@ -1,5 +1,4 @@
-# EquipaFácil – Fase 4 (Desenvolvimento)
-
+# EquipaFácil –
 Sistema de empréstimo e controle de equipamentos, feito em **JavaScript**:
 
 - **Navegador (telas):** HTML + CSS + JavaScript puro (pasta `public/`)
@@ -61,7 +60,7 @@ equipafacil/
 - **5.4 Funcionalidade 2 (código):** `src/rotas/emprestimos.js` (rota `POST /emprestimos`) e `public/js/emprestimo-novo.js`.
   Cole só o trecho principal, como texto.
 
-## Plano de testes (Fase 5) – como executar
+## Plano de testes – como executar
 
 | ID | Como testar | Resultado esperado |
 |---|---|---|
