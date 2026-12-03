@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Empréstimos em aberto - EquipaFácil</title>
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body data-pagina="emprestimos-abertos.html">
+  <header id="topo"></header>
+  <main>
+    <h1>Empréstimos em aberto</h1>
+    <p class="subtitulo">Empréstimos atrasados aparecem destacados.</p>
+
+    <div id="mensagem" class="mensagem" hidden></div>
+
+    <div class="tabela-cartao">
+      <table>
+        <thead>
+          <tr><th>Funcionário</th><th>Equipamento</th><th>Data prevista</th><th>Situação</th><th>Ação</th></tr>
+        </thead>
+        <tbody id="lista-emprestimos"></tbody>
+      </table>
+    </div>
+  </main>
+  <script src="js/api.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/emprestimos-abertos.js"></script>
+</body>
+</html>

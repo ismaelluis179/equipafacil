@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Novo empréstimo - EquipaFácil</title>
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body data-pagina="emprestimo-novo.html">
+  <header id="topo"></header>
+  <main>
+    <h1>Novo empréstimo</h1>
+    <p class="subtitulo">Registre a retirada de um equipamento por um funcionário.</p>
+
+    <div id="mensagem" class="mensagem" hidden></div>
+
+    <form id="form-emprestimo" class="cartao" novalidate>
+      <div class="campo">
+        <label for="funcionario">Funcionário *</label>
+        <select id="funcionario"><option value="">Selecione o funcionário</option></select>
+      </div>
+      <div class="campo">
+        <label for="equipamento">Equipamento disponível *</label>
+        <select id="equipamento"><option value="">Selecione o equipamento</option></select>
+      </div>
+      <div class="campo">
+        <label for="retirada">Data de retirada</label>
+        <input type="text" id="retirada" readonly>
+      </div>
+      <div class="campo">
+        <label for="prevista">Data prevista de devolução *</label>
+        <input type="date" id="prevista">
+      </div>
+      <div class="acoes">
+        <button type="button" class="btn btn-secundario" id="btn-cancelar">Cancelar</button>
+        <button type="submit" class="btn btn-primario">Confirmar</button>
+      </div>
+    </form>
+  </main>
+  <script src="js/api.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/emprestimo-novo.js"></script>
+</body>
+</html>
