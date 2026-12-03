@@ -1,0 +1,20 @@
+{
+  "name": "equipafacil",
+  "version": "1.0.0",
+  "private": true,
+  "description": "EquipaFácil - sistema de empréstimo e controle de equipamentos (Projeto Integrado)",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "seed": "node banco/seed.js",
+    "test": "node src/validacao.teste.js"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "express-session": "^1.18.0",
+    "mysql2": "^3.11.0"
+  }
+}
