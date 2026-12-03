@@ -1,6 +1,3 @@
-// Popula o banco com dados de exemplo (rode uma vez: npm run seed)
-// Cria o administrador (senha em hash), categorias, funcionários, equipamentos
-// e 2 empréstimos atrasados para demonstrar o destaque na tela.
 const bcrypt = require('bcryptjs');
 const pool = require('../src/db');
 
